@@ -1,0 +1,7 @@
+#target email-ids  listing
+
+100@gmail.com
+
+@hit.edu.in
+
+@gmail.com
